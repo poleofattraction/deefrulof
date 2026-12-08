@@ -1,0 +1,17 @@
+name: NameTagModels
+version: '${version}'
+main: dev.hollowpine.nametagmodels.NameTagModelsPlugin
+api-version: '1.21'
+depend: [ModelEngine]
+description: Накладає моделі ModelEngine на коней за іменем з бирки.
+
+commands:
+  nametagmodels:
+    description: Перезавантажити конфіг і перевірити всіх завантажених коней
+    usage: /nametagmodels reload
+    aliases: [ntm]
+    permission: nametagmodels.admin
+
+permissions:
+  nametagmodels.admin:
+    default: op
